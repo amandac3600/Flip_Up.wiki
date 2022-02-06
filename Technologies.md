@@ -1,3 +1,3 @@
 ### Technologies
-- Frontend: React
-- Backend: MongoDB / Express / Node.js
+- Frontend: React, HTML, CSS
+- Backend: MongoDB, Express, Node.js, Amazon S3
