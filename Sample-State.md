@@ -35,6 +35,7 @@
                 back: "Aquatic reptile",
             },
         },
+        },
         ui: {
             loading: true / false
         },
@@ -46,5 +47,7 @@
         session: { 
             currentUserId: 1 
         }
+    }
+}
         
 ```
