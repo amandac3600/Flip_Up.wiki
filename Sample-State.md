@@ -12,6 +12,9 @@
                 friend_ids: [1],
                 friend_requests: [2],
                 friends_requested: [3],
+                wins: [2, 3],
+                losses: [3],
+                points: 50
             },
         },
         decks: {
