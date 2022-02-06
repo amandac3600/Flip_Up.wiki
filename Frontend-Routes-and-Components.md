@@ -13,4 +13,4 @@
 - ```/decks/new```
   - ```DeckForm```
 - ```/decks/:deckId/edit```
-  -```EditDeckForm```
+  - ```EditDeckForm```
