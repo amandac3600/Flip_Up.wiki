@@ -35,19 +35,17 @@
                 back: "Aquatic reptile",
             },
         },
-        },
-        ui: {
-            loading: true / false
-        },
-        errors: {
-            session: ["Incorrect username/password"],
-            deck: ["Name can't be blank", "Must select privacy"],
-            card: ["Front can't be blank", "Back can't be blank"]
-        },
-        session: { 
-            currentUserId: 1 
-        }
+    },
+    ui: {
+        loading: true / false
+    },
+    errors: {
+        session: ["Incorrect username/password"],
+        deck: ["Name can't be blank", "Must select privacy"],
+        card: ["Front can't be blank", "Back can't be blank"]
+    },
+    session: { 
+        currentUserId: 1 
     }
-}
-        
+}      
 ```
