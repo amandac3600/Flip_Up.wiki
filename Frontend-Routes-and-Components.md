@@ -18,7 +18,7 @@
   - ```DeckShowComponent```
 - ```/decks/:deckId/edit```
   - ```EditDeckForm```
-- ```decks/:deckId/study```
+- ```/decks/:deckId/study```
   - ```StudyComponent```
 
 - ```/compete/:gameId```
