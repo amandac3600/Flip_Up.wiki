@@ -4,18 +4,29 @@
   - ```LoginForm```
 - ```/signup```
   - ```SignupForm```
+- ```/about```
+  - ```AboutComponent```
 
-- ```/users/:userId```
+- ```/profile```
   - ```ProfileComponent```
-- ```/users/:userId/edit```
+- ```/profile/update```
   - ```EditUserForm```
 
 - ```/decks/new```
   - ```DeckForm```
+- ```/decks/:id```
+  - ```DeckShowComponent```
 - ```/decks/:deckId/edit```
   - ```EditDeckForm```
 - ```decks/:deckId/study```
   - ```StudyComponent```
-- ```decks/:deckId/battle```
-  - ```BattleComponent```
+
+- ```/compete/:gameId```
+  - ```CompeteModeComponent```
+
+
+- ```/search/:filters```
+  - ```SearchResultIndexComponent```
+- ```/search/```
+  - ```SearchResultIndexComponent```
 
