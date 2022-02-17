@@ -1,1 +1,1 @@
-Welcome to the Flash_Up wiki!
+Welcome to the Flip_Up wiki!
